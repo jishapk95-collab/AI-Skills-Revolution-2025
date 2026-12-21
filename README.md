@@ -1,6 +1,6 @@
 # The AI Skills Revolution: A Global Analysis of AI Job Market Demand, Salary Trends and Workforce Transformation (2024–2025)
 
-Global AI Job Market Analysis using Python
+This project explores global AI job market trends in 2025, focusing on salary patterns, job demand, experience levels, employment types, geographical distribution and working arrangements. The objective is to identify meaningful patterns and insights from global AI job market data using Python and Exploratory Data Analysis (EDA).
 
 Project Overview
 
